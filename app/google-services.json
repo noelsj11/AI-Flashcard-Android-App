@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "180640475081",
+    "project_id": "aiflashcard-1ed56",
+    "storage_bucket": "aiflashcard-1ed56.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180640475081:android:58eae527f172b98361ea18",
+        "android_client_info": {
+          "package_name": "com.example.aiflashcard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "180640475081-c5q8jrcllf42d5iji08cf9d7la7s6p4k.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.aiflashcard",
+            "certificate_hash": "9ca3911da1bafa5938d4675f2dc70c80537d7180"
+          }
+        },
+        {
+          "client_id": "180640475081-ju5sget22d2rrclg0952t969kraggju7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3mVnQPYQzgRMW3Vi3WvyCkvrG4Jxq4Sg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "180640475081-ju5sget22d2rrclg0952t969kraggju7.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

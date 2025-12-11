@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">AI Flashcard</string>
+    <string name="default_web_client_id">
+        180640475081-ju5sget22d2rrclg0952t969kraggju7.apps.googleusercontent.com
+    </string>
+</resources>
